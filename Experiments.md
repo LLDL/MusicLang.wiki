@@ -1,7 +1,14 @@
 ## Managing Experiments
+### Creating Experiments
+### Ending Experiments
+### Limiting Participation
 ## Managing Participants
+### Paying Participants
+### Checking for Participant Validity
 ## Managing Data
-### Viewing Results
+### Exporting Results
+### Deleting Invalid Results
+### Backing Up Data
 ## Custom Plugins
 ### binary-audio.js
 ### gender-info.js
