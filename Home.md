@@ -1,2 +1,2 @@
 # MusicLang Wiki
-## Maintenance, Contribution, and Usage Documentation
+This wiki details requirements and instructions for running MusicLang experiments and maintaining the required infrastructure for MusicLang.
