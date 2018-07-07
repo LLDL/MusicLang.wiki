@@ -1,7 +1,7 @@
-## Adding Participants
-## Managing Data
-## Viewing Results
+## Managing Experiments
 ## Managing Participants
+## Managing Data
+### Viewing Results
 ## Custom Plugins
 ### binary-audio.js
 ### gender-info.js
