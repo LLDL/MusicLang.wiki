@@ -1,11 +1,10 @@
-# Requirements
+# Server Requirements
 
 ## OS
 
 ## Packages
 
-# Maintenance
-
+# Server Maintenance
 ## Accessing Server
 ## Updating Server
 ## JATOS
