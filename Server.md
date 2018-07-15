@@ -10,7 +10,7 @@ MusicLang requires installations of:
 * [openjdk-7-jre](http://openjdk.java.net/install/)
 # Server Maintenance
 ## Accessing Server
-It is crucial that you familiarize yourself with basic Linux commands before attempting to access the server. A Linux server can be accidentally brought down with just a command or two. *TODO: Update once sudoer status of langdev is known.
+It is crucial that you familiarize yourself with basic Linux commands before attempting to access the server. A Linux server can be accidentally brought down with just a command or two. *****TODO: Update once sudoer status of langdev is known.****
 
 Tutorials are available from DigitalOcean's website:
 * [An Introduction to the Linux Terminal](https://www.digitalocean.com/community/tutorials/an-introduction-to-the-linux-terminal)
