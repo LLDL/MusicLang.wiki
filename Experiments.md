@@ -1,3 +1,7 @@
+## Managing Data
+### Exporting Results
+### Deleting Invalid Results
+### Backing Up Data
 ## Managing Experiments
 ### Creating Experiments
 ### Ending Experiments
@@ -5,10 +9,6 @@
 ## Managing Participants
 ### Paying Participants
 ### Checking for Participant Validity
-## Managing Data
-### Exporting Results
-### Deleting Invalid Results
-### Backing Up Data
 ## Custom Plugins
 ### binary-audio.js
 ### gender-info.js
