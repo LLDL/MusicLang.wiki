@@ -10,16 +10,20 @@ MusicLang requires installations of:
 * [openjdk-7-jre](http://openjdk.java.net/install/)
 # Server Maintenance
 ## Accessing Server
-It is crucial that you familiarize yourself with basic Linux commands before attempting to access the server. A Linux server can be accidentally brought down with just a command or two. *****TODO: Update once sudoer status of langdev is known.****
 
-Tutorials are available from DigitalOcean's website:
+### Notes
+It is crucial that you familiarize yourself with basic Linux commands before attempting to access the server. A Linux server can be accidentally brought down with just a command or two. *****TODO: Update once sudoer status of langdev is known.**** Tutorials are available from DigitalOcean's website:
 * [An Introduction to the Linux Terminal](https://www.digitalocean.com/community/tutorials/an-introduction-to-the-linux-terminal)
 * [Basic Linux Navigation and File Management](https://www.digitalocean.com/community/tutorials/basic-linux-navigation-and-file-management)
-* MusicLang resides on linguistics.arts.sfu.ca
-* The server is accessible by SSHing langdev@linguistics.arts.sfu.ca
-* If you are attempting to access 
+
+### SSH
+MusicLang resides on linguistics.arts.sfu.ca, which is accessible by [SSHing](https://www.digitalocean.com/community/tutorials/ssh-essentials-working-with-ssh-servers-clients-and-keys) langdev@linguistics.arts.sfu.ca. If you are attempting to access the server off campus, you will need to SSH into the gateway server, gate1.its.sfu.ca with the langdev credentials, then ssh into linguistics.arts.sfu.ca from there.
 ## Updating Server
+* It will occasionally be necessary to run updates on the server, once or twice a month should suffice. 
+* Access the server and run `apt-get update`.
 ## JATOS
+Roughly once a month, check [the JATOS release page](https://github.com/JATOS/JATOS/releases) to see if a new version has been released. If there has been, read the changelog to ensure it will not break compatibility with our server. If it does not seem to break compatibility, first make a backup of the data and run the update according to [these instructions](http://www.jatos.org/Updating-a-JATOS-server-installation.html).
+
 ## jsPsych
 ## Experiments
 ## JATOS
