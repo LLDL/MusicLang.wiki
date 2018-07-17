@@ -1,12 +1,12 @@
 ## Managing Data
 ### Exporting Results
-1. Make sure you have a text editor that supports plugins, such as (Visual Studio Code)[https://code.visualstudio.com/].
+1. Make sure you have a text editor that supports plugins, such as [Visual Studio Code](https://code.visualstudio.com/).
 1. Make sure you have a JSON pretty-printer plugin installed. For Visual Studio Code, Beautify by HookyQR is a good choice.
-1. (Log into JATOS)[167.99.177.178/jatos/login] **TODO: Change to actual domain when production's up
+1. [Log into JATOS](167.99.177.178/jatos/login) **TODO: Change to actual domain when production's up
 1. Select the study you are interested in (MusicLang - English Native or MusicLang - Mandarin Native) on the left sidebar
 1. Participant Questionaire/Consent Forms and Results are stored in separate components, and are connected only by ID numbers assigned by JATOS.
 1. Press "Results" in the Questionaire row to list all the runs of the component.
-1. Press either "Export All" or "Export Selected", saving the file with the (.json)[https://json.org/] extension.
+1. Press either "Export All" or "Export Selected", saving the file with the [.json](https://json.org/) extension.
 1. Repeat the last two steps for MusicLangEng or MusicLangMand.
 
 
