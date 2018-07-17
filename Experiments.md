@@ -32,7 +32,7 @@
 
 `"102": [{...}]}`
 
-10. Once the files are in proper JSON, we can prettify them to make them readable. Simply press F1, type `Beautify file`, and press enter. the file should now be readable.
+10. Once the files are in proper JSON, we can prettify them to make them readable. Simply press F1, type `Beautify file`, and press enter. The file should now be readable.
 
 ### Deleting Invalid Results
 ### Backing Up Data
